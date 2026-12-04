@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobashir Editor | Creative Editing Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">MOBASHIR EDITOR <span>✦</span> CREATIVE VIDEO & DESIGN STUDIO</div>
+<header class="site-header">
+<a class="brand" href="#home"><span class="brand-mark">ME</span><span>MOBASHIR <b>EDITOR</b></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#services">Services & Prices</a><a href="#order">Order Now</a></nav>
+<a class="header-cta" href="#order">Let's Create <span>↗</span></a>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+<div class="hero-content">
+<div class="eyebrow"><span class="live-dot"></span> VIDEO • REELS • PHOTO • LOGO</div>
+<h1>MAKE YOUR<br><span class="gradient-text">CONTENT</span><br>UNFORGETTABLE.</h1>
+<p class="hero-copy">Creative video editing, stunning reels, clean photo edits and unique logo designs — made to give your content its own identity.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#order">Order Your Edit <span>↗</span></a><a class="text-link" href="#services">View services <span>↓</span></a></div>
+<div class="hero-stats"><div><strong>01</strong><small>Creative ideas</small></div><div><strong>02</strong><small>Clean editing</small></div><div><strong>03</strong><small>Your style</small></div></div>
+</div>
+<div class="hero-art"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+<div class="art-card card-back"><span>CREATIVE</span><b>STUDIO</b><i>✦</i></div>
+<div class="art-card card-front"><div class="play-icon">▶</div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>YOUR STORY. OUR CUT.</span></div>
+<div class="floating-tag tag-top">✦ VIDEO EDITING</div><div class="floating-tag tag-bottom">✧ MADE TO STAND OUT</div></div>
+</section>
+<div class="ticker"><div>SHORT REELS <span>✦</span> VIDEO EDITING <span>✦</span> PHOTO EDITING <span>✦</span> LOGO DESIGN <span>✦</span> SHORT REELS <span>✦</span></div></div>
+<section class="section services-section" id="services">
+<div class="section-heading"><div><div class="eyebrow">OUR CREATIVE SERVICES</div><h2>CHOOSE YOUR<br><span class="gradient-text">EDITING STYLE.</span></h2></div><p>Choose the service you need and see the starting price below. Final cost depends on your project requirements.</p></div>
+<div class="service-grid">
+<article class="service-card service-pink"><div class="service-icon">▶</div><span class="service-number">01 / REELS</span><h3>Short Reel<br>Editing</h3><p>Instagram Reels, TikTok videos and YouTube Shorts with engaging cuts and effects.</p><div class="service-bottom"><b>Starting from Rs. 500</b><span>↗</span></div></article>
+<article class="service-card service-purple"><div class="service-icon">▣</div><span class="service-number">02 / VIDEO</span><h3>Long Video<br>Editing</h3><p>Long videos, YouTube content, vlogs, tutorials and promotional video edits.</p><div class="service-bottom"><b>Starting from Rs. 1,500</b><span>↗</span></div></article>
+<article class="service-card service-blue"><div class="service-icon">✳</div><span class="service-number">03 / DESIGN</span><h3>Logo<br>Design</h3><p>Creative logo designs for personal brands, channels, shops and businesses.</p><div class="service-bottom"><b>Starting from Rs. 1,000</b><span>↗</span></div></article>
+<article class="service-card service-orange"><div class="service-icon">▧</div><span class="service-number">04 / PHOTO</span><h3>Photo<br>Editing</h3><p>Photo enhancement, background cleanup and stylish edits for your pictures.</p><div class="service-bottom"><b>Starting from Rs. 300</b><span>↗</span></div></article>
+</div>
+<p class="pricing-note">* These are starting prices in PKR. Final price may vary depending on editing time and project details.</p>
+</section>
+<section class="creative-band"><div class="eyebrow">YOUR IDEA. YOUR STYLE.</div><h2>LET'S MAKE SOMETHING<br><span class="gradient-text">AMAZING.</span></h2><p>Choose your service, explain your idea and send your order directly through WhatsApp.</p><a class="btn btn-light" href="#order">Start Your Project <span>↗</span></a></section>
+<section class="order-section" id="order"><div class="order-wrap">
+<div class="order-intro"><div class="eyebrow"><span class="live-dot"></span> PLACE YOUR ORDER</div><h2>READY TO<br><span class="gradient-text">GET EDITED?</span></h2><p>Fill in these three details. Your order message will open in WhatsApp, ready for you to send.</p><div class="order-note"><span>✦</span><div><b>Simple ordering</b><small>Enter your name, choose a service and describe what you need.</small></div></div></div>
+<form class="order-form" id="orderForm"><div class="form-title"><span>PROJECT REQUEST</span><span class="form-step">01 — 03</span></div>
+<label for="clientName">YOUR NAME</label><input id="clientName" type="text" placeholder="Enter your name" required>
+<label for="service">CHOOSE YOUR SERVICE</label><select id="service" required><option value="" disabled selected>Select a service</option><option>Short Reel Editing</option><option>Long Video Editing</option><option>Logo Design</option><option>Photo Editing</option></select>
+<label for="details">PROJECT DETAILS</label><textarea id="details" rows="5" placeholder="Describe exactly what you want..." required></textarea>
+<button class="btn btn-primary submit-btn" type="submit">ORDER NOW <span>↗</span></button><p class="form-foot">WhatsApp opens with your order message. Press Send there.</p><p class="form-error" id="formError" role="alert"></p></form>
+</div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">ME</span><span>MOBASHIR <b>EDITOR</b></span></a><p>Creative editing for content that stands out.</p><a class="back-top" href="#home">BACK TO TOP ↑</a><div class="copyright">© <span id="year"></span> MOBASHIR EDITOR. ALL RIGHTS RESERVED.</div></footer>
+<script src="script.js"></script>
+</body></html>
